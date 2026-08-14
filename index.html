@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dropdown Navigation Bar -->
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="#">More ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="Activities/activities.html">Activities</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content: Facebook Profile Layout -->
+    <main id="main-content">
+        <div class="fb-card">
+            <!-- Cover Photo Header -->
+            <div class="fb-cover">
+                <!-- Circle Profile Picture View -->
+                <div class="fb-avatar-container">
+                    <img src="https://via.placeholder.com/150" alt="Profile Picture" class="fb-avatar">
+                </div>
+            </div>
+
+            <!-- Profile Info Header -->
+            <div class="fb-profile-info">
+                <h1>Your Name Here</h1>
+                <p class="fb-bio">Welcome to my personal portfolio! Check out my work and details below.</p>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Profile Posts / Layout Grid -->
+            <div class="fb-grid">
+                <!-- Left Sidebar / Intro -->
+                <aside class="fb-intro-card">
+                    <h3>Intro</h3>
+                    <p>🎓 Student at Your School</p>
+                    <p>💻 Passionate about Web Development</p>
+                    <p>📍 Philippines</p>
+                </aside>
+
+                <!-- Main Feed / Posts -->
+                <section class="fb-feed">
+                    <article class="fb-post">
+                        <div class="post-header">
+                            <img src="https://via.placeholder.com/50" alt="Avatar" class="small-avatar">
+                            <div>
+                                <h4>Your Name Here</h4>
+                                <span>Featured Project</span>
+                            </div>
+                        </div>
+                        <p>Welcome to my portfolio! Explore my activities and details using the dropdown menu above.</p>
+                    </article>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Marina Fajardo. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

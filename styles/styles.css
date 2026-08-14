@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities | My Portfolio</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- Dropdown Navigation Bar -->
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="../index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="#">More ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="../about.html">About Me</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section class="info-card">
+            <h1>My Activities</h1>
+            <p>Click on any activity item below to view its content details in a pop-up window.</p>
+
+            <!-- Activity Items List -->
+            <div class="activity-list">
+                <a href="#popup-activity1" class="activity-item">
+                    <h3>Activity 1: HTML Basics & Structure</h3>
+                    <p>Click to open document details...</p>
+                </a>
+
+                <a href="#popup-activity2" class="activity-item">
+                    <h3>Activity 2: CSS Styling & Flexbox</h3>
+                    <p>Click to open document details...</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Pure CSS Modal Popups -->
+        <div id="popup-activity1" class="modal-overlay">
+            <div class="modal-content">
+                <a href="#" class="close-btn">&times;</a>
+                <h2>Activity 1 PDF Details</h2>
+                <hr class="divider">
+                <p>This pop-up contains the contents for Activity 1. You can embed a PDF preview or write sample text here.</p>
+                <iframe src="../Portfolio_Website_HTML_CSS_Tutorial.pdf" width="100%" height="400px"></iframe>
+            </div>
+        </div>
+
+        <div id="popup-activity2" class="modal-overlay">
+            <div class="modal-content">
+                <a href="#" class="close-btn">&times;</a>
+                <h2>Activity 2 PDF Details</h2>
+                <hr class="divider">
+                <p>This pop-up contains the contents for Activity 2. Add your assignment submission or PDF content here.</p>
+                <iframe src="../Portfolio_Website_HTML_CSS_Tutorial.pdf" width="100%" height="400px"></iframe>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Marina Fajardo. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
